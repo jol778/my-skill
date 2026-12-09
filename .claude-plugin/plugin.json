@@ -1,7 +1,7 @@
 {
   "name": "blender-skills",
-  "version": "1.4.0",
-  "description": "Blender Skills pack with 94 specialized skills for technical art, genre/style direction, modeling, VFX, engine export, and Blender MCP production workflows, plus 15 Superpowers workflow skills (brainstorming, planning, TDD, debugging, code review).",
+  "version": "1.5.0",
+  "description": "Blender Skills pack with 94 specialized skills for technical art, genre/style direction, modeling, VFX, engine export, and Blender MCP production workflows, plus 15 Superpowers workflow skills and skill-finder (brainstorming, planning, TDD, debugging, code review).",
   "author": {
     "name": "arjun988",
     "url": "https://github.com/arjun988"

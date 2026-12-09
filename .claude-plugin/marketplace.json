@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Blender Skills production skills for Cursor and Claude Code with Blender MCP integration",
-    "version": "1.4.0"
+    "version": "1.5.0"
   },
   "plugins": [
     {
       "name": "blender-skills",
       "source": "./",
-      "description": "109 skills: 94 specialized Blender skills plus 15 Superpowers workflow skills (brainstorming, planning, TDD, debugging, code review): director orchestration, modeling/production/pipeline, extended art styles, horror packs, world/mood packs, gameplay genre direction, character archetypes, and visual eras. Subtype details in skill references. Blender skills built for Blender MCP.",
-      "version": "1.4.0",
+      "description": "110 skills: 94 specialized Blender skills plus 15 Superpowers workflow skills (brainstorming, planning, TDD, debugging, code review) plus skill-finder: director orchestration, modeling/production/pipeline, extended art styles, horror packs, world/mood packs, gameplay genre direction, character archetypes, and visual eras. Subtype details in skill references. Blender skills built for Blender MCP.",
+      "version": "1.5.0",
       "author": {
         "name": "blender-skills"
       },
